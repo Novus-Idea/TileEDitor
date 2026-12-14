@@ -1,8 +1,8 @@
 # TileEDitor
-#───────────────────────────────────────────────────────────────────────────────
-                                     #┌───┐
-                                     #│TED│
-                                     #└───┘
+───────────────────────────────────────────────────────────────────────────────
+                                     ┌───┐
+                                     │TED│
+                                     └───┘
 
     This program is TED (Tile EDitor).  Ted is the program that Apogee used
 to create all the levels that are in Rise of the Triad.  Ted has also been used
